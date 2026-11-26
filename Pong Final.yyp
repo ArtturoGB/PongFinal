@@ -35,8 +35,6 @@
   },
   "name":"Pong Final",
   "resources":[
-    {"id":{"name":"obj_bola","path":"objects/obj_bola/obj_bola.yy",},},
-    {"id":{"name":"obj_bola2","path":"objects/obj_bola2/obj_bola2.yy",},},
     {"id":{"name":"obj_botao_inicio","path":"objects/obj_botao_inicio/obj_botao_inicio.yy",},},
     {"id":{"name":"obj_botao_multiplayer","path":"objects/obj_botao_multiplayer/obj_botao_multiplayer.yy",},},
     {"id":{"name":"obj_gol","path":"objects/obj_gol/obj_gol.yy",},},
