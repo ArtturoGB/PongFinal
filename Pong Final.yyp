@@ -39,6 +39,7 @@
     {"id":{"name":"obj_botao_inicio","path":"objects/obj_botao_inicio/obj_botao_inicio.yy",},},
     {"id":{"name":"obj_botao_multiplayer","path":"objects/obj_botao_multiplayer/obj_botao_multiplayer.yy",},},
     {"id":{"name":"obj_gol","path":"objects/obj_gol/obj_gol.yy",},},
+    {"id":{"name":"obj_msgimportante","path":"objects/obj_msgimportante/obj_msgimportante.yy",},},
     {"id":{"name":"obj_musica","path":"objects/obj_musica/obj_musica.yy",},},
     {"id":{"name":"obj_player1","path":"objects/obj_player1/obj_player1.yy",},},
     {"id":{"name":"obj_player2","path":"objects/obj_player2/obj_player2.yy",},},
