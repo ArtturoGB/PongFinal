@@ -1,0 +1,2 @@
+//mudando a imagem do botão
+image_index = 0
